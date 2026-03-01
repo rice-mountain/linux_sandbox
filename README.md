@@ -12,3 +12,22 @@ $ sudo adduser `id -un` libvirt
 $ sudo adduser `id -un` libvirt-qemu
 $ sudo adduser `id -un` kvm
 ```
+
+# Command 
+## sar
+```bash
+# CPU0 のデータを、1秒ごとに1回だけ採取
+sar -P 0 1 1
+```
+
+## taskset
+```bash
+# CPU0 で、./inf-loop.py を バックグラウンドで実行する
+taskset -c 0 ./inf-loop.py &
+```
+
+## ps
+```bash
+ps aux
+ps aux --no-header | wc -l
+```
